@@ -53,4 +53,19 @@ Struct Sessions{
     "sessionId",int,
 }
 ```
+-output:
+```
+{
+    "votes":int,
+    "remainingNum":int,
+    "seat":[]seat
+}
+```
+## 数据类型
+```
+{
+    "row":int,
+    "column":int
+}
+```
 
