@@ -9,7 +9,7 @@
 
 ```
 {
-    "movieName":String
+    "movieId":int
 }
 ```
 
@@ -117,5 +117,33 @@ Struct Order{
     "userName":String,
     "userPwd":String,
     "userImg":String 
+}
+```
+## 5.获取热映电影API
+> url:/getHotMovie
+- input:null
+- output:
+{
+    "movieId":int,
+    "movieName":String,
+    "rating":float,
+    "actors":String,
+    "nearestCinemaCount":int,
+    "palyTimes":int,
+    "img":String
+}
+
+## 6.获取电影详情
+> url:/getMovieDetail
+- input:
+```
+{
+    "movieId":int,
+}
+```
+- output:
+```
+{
+    "story":String
 }
 ```
