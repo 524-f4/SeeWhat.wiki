@@ -31,6 +31,7 @@ Struct Cinemas{
 ```
 
 ```
+场次
 Struct Sessions{
     "sessionId":int,
     "startTime":String,
@@ -39,3 +40,17 @@ Struct Sessions{
     "votes":int
 }
 ```
+
+## 获取某场次票数和座位的API
+
+> url /getSessioninfo
+
+- input:
+```
+{
+    "moviedId":int,
+    "cinemaId",int,
+    "sessionId",int,
+}
+```
+
