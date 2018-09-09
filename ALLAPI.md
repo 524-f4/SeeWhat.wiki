@@ -69,7 +69,7 @@ Struct Seat{
     "column":int
 }
 ```
-## 根据用户id获取订单信息
+## 3.根据用户id获取订单信息
 > url:/getOrderInfor
 
 - input:
@@ -88,6 +88,7 @@ Struct Seat{
 ```
 Struct Order{
     "orderId":int,
+    "status":boolean,
     "orderNumber":String,
     "orderTime":String,
     "movieName":String,
@@ -96,5 +97,22 @@ Struct Order{
     "startTime":String,
     "price":int,
     "seat":[]Seat
+}
+```
+
+## 4.根据userId获取用户信息`
+> url:/getUserInfor
+- input:
+```
+{
+    "userId":id,
+}
+```
+-output:
+````
+{
+    "userName":String,
+    "userPwd":String,
+    "userImg":String 
 }
 ```
