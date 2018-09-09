@@ -17,7 +17,7 @@
 }
 ```
 
-## 接口的数据类型
+### 数据类型
 - DataType
 
 ```
@@ -61,11 +61,11 @@ Struct Sessions{
     "seat":[]seat
 }
 ```
-## 数据类型
+### 数据类型
 ```
 {
     "row":int,
     "column":int
 }
 ```
-
+##
