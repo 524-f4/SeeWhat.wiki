@@ -85,6 +85,7 @@ Struct Seat{
 }
 ```
 ###数据结构
+```
 Struct Order{
     "orderId":int,
     "orderNumber",String,
@@ -96,3 +97,4 @@ Struct Order{
     "price":int,
     "seat":[]Seat
 }
+```
