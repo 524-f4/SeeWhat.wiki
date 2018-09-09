@@ -1,6 +1,6 @@
 # 接口列表
 
-## 1.获取周边影院API
+## 1.获取周边影院
 
 > url:/getSurroundCinemas
 
@@ -20,7 +20,7 @@
 }
 ```
 
-## 2.获取某场次票数和座位的API
+## 2.获取某场次票数和座位
 
 > url /getSessioninfo
 
