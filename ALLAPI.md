@@ -34,6 +34,7 @@ Struct Cinemas{
 场次
 Struct Sessions{
     "sessionId":int,
+    "sessionNumber":int
     "startTime":String,
     "endTime":String,
     "price":float,
@@ -63,9 +64,35 @@ Struct Sessions{
 ```
 ### 数据类型
 ```
-{
+Struct Seat{
     "row":int,
     "column":int
 }
 ```
-##
+## 根据用户id获取订单信息
+> url:/getOrderInfor
+
+- input:
+```
+{
+    "userId",int
+}
+```
+- ouput:
+```
+{
+    "orders":[]Order
+}
+```
+###数据结构
+Struct Order{
+    "orderId":int,
+    "orderNumber",String,
+    "orderTime":String,
+    "movieName":String,
+    "cinemasName":int,
+    "sessionNum":int,
+    "startTime":String,
+    "price":int,
+    "seat":[]Seat
+}
