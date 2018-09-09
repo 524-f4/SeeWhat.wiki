@@ -6,7 +6,7 @@
 
 ```
 {
-    "movieId":int
+    "movieName":String
 }
 ```
 
