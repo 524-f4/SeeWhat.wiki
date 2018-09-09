@@ -1,8 +1,15 @@
-#获取周边影院API 
+## 获取周边影院API 
 
-input:{
+> url:/getSurroundCinemas
+
+- input:
+
+```{
     "movieId":int
 }
-output:{
+```
+
+- output:
+```{
     "cinemas":[]Cinemas
-}
+```}
