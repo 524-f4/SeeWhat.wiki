@@ -111,7 +111,7 @@ Struct Order{
     "userId":id,
 }
 ```
--output:
+- output:
 ````
 {
     "userName":String,
@@ -132,9 +132,11 @@ Struct Order{
     "palyTimes":int,
     "img":String
 }
+```
 
 ## 6.获取电影详情
 > url:/getMovieDetail
+
 - input:
 ```
 {
