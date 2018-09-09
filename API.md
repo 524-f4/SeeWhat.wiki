@@ -80,48 +80,8 @@
 
 ```javascript
 {
-    userName: String,
-    userPwd: String,
-    userImg: String,
-}
-```
-
-## 5.获取热映电影API
-
-> url:/getHotMovie
-
-- input:null
-
-- output:
-
-```javascript
-{
-    movieId: int,
-    movieName: String,
-    rating: float,
-    actors: String,
-    nearestCinemaCount: int,
-    palyTimes: int,
-    img: String
-}
-```
-
-## 6.获取电影详情
-
-> url:/getMovieDetail
-
-- input:
-
-```javascript
-{
-    movieId: int,
-}
-```
-
-- output:
-
-```javascript
-{
-    story: String
+    userName: string,
+    userPwd: string,
+    userImg: string,
 }
 ```
