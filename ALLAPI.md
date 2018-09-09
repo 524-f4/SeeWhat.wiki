@@ -50,8 +50,8 @@ Struct Sessions{
 ```
 {
     "moviedId":int,
-    "cinemaId",int,
-    "sessionId",int,
+    "cinemaId":int,
+    "sessionId":int,
 }
 ```
 -output:
@@ -75,7 +75,7 @@ Struct Seat{
 - input:
 ```
 {
-    "userId",int
+    "userId":int
 }
 ```
 - ouput:
@@ -88,7 +88,7 @@ Struct Seat{
 ```
 Struct Order{
     "orderId":int,
-    "orderNumber",String,
+    "orderNumber":String,
     "orderTime":String,
     "movieName":String,
     "cinemasName":int,
