@@ -112,17 +112,22 @@ Struct Order{
 }
 ```
 - output:
-````
+```
 {
     "userName":String,
     "userPwd":String,
     "userImg":String 
 }
 ```
+
 ## 5.获取热映电影API
+
 > url:/getHotMovie
+
 - input:null
+
 - output:
+```
 {
     "movieId":int,
     "movieName":String,
