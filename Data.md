@@ -30,12 +30,12 @@ Struct Seat{
 Struct Order{
     orderId: int,    //订单id
     status: bool,    //真-已付款 假-未付款
-    orderNumber: String,    //订单号
-    orderTime: String,    //订单时间
-    movieName: String,    //电影名
+    orderNumber: string,    //订单号
+    orderTime: string,    //订单时间
+    movieName: string,    //电影名
     cinemasName: int,    //影院名
     sessionNum: int,    //场次号
-    startTime: String,    //开始时间
+    startTime: string,    //开始时间
     price: int,    //应付多少
     seat: []Seat,    //已选座位
 }
