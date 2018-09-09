@@ -39,7 +39,6 @@
 ```javascript
 {
     votes: int,
-    remainingNum: int,
     seat: []seat
 }
 ```
