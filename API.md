@@ -8,7 +8,7 @@
 
 ```javascript
 {
-    movieId: int
+    movieId: int   //电影id
 }
 ```
 
@@ -16,7 +16,7 @@
 
 ```javascript
 {
-    cinemas: []Cinemas
+    cinemas: []Cinemas  //周边所有影院
 }
 ```
 
@@ -28,9 +28,9 @@
 
 ```javascript
 {
-    moviedId: int,
-    cinemaId: int,
-    sessionId: int,
+    movieId: int,    //电影id
+    cinemaId: int,    //影院id
+    sessionId: int,    //场次id
 }
 ```
 
@@ -38,8 +38,8 @@
 
 ```javascript
 {
-    votes: int,
-    seat: []seat
+    votes: int,    //剩余票数
+    seat: []Seat    //所有座位
 }
 ```
 
@@ -51,7 +51,7 @@
 
 ```javascript
 {
-    userId: int
+    userId: int    //用户id
 }
 ```
 
@@ -59,7 +59,7 @@
 
 ```javascript
 {
-    orders: []Order
+    orders: []Order    //所有订单
 }
 ```
 
@@ -71,7 +71,7 @@
 
 ```javascript
 {
-    userId: id,
+    userId: id,    //用户id
 }
 ```
 
@@ -79,8 +79,8 @@
 
 ```javascript
 {
-    userName: string,
-    userPwd: string,
-    userImg: string,
+    userName: string,    //用户名
+    userPwd: string,    //用户密码
+    userImg: string,    //用户头像
 }
 ```
