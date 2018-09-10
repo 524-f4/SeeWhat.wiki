@@ -3,7 +3,7 @@
 [获取热映电影](https://api-m.mtime.cn/Showtime/LocationMovies.api?locationId=290)
 [获取电影详情](https://ticket-api-m.mtime.cn/movie/detail.api?locationId=290&movieId=226992)
 
-## 5.获取热映电影API
+## 1.获取热映电影API
 
 > url:/getHotMovie
 
@@ -23,7 +23,7 @@
 }
 ```
 
-## 6.获取电影详情
+## 2.获取电影详情
 
 > url:/getMovieDetail
 
