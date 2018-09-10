@@ -4,38 +4,38 @@
 
 // 影院
 Struct Cinemas{
-    cinnemasId: int,    //影院id
+    cinnemasId: int,        //影院id
     cinemasName: string,    //影院名
-    cinemasPlace: string,    //影院地点
+    cinemasPlace: string,   //影院地点
     sessions: []Sessions    //所有场次
 }
 
 // 场次
 Struct Sessions{
-    sessionId: int,    //场次id
+    sessionId: int,        //场次id
     sessionNumber: int,    //场次名
-    startTime: string,    //开始时间
-    endTime: string,    //结束时间
-    price: float,    //售价
-    votes: int,    //剩余票数
+    startTime: string,     //开始时间
+    endTime: string,       //结束时间
+    price: float,          //售价
+    votes: int,            //剩余票数
 }
 
 //座位
 Struct Seat{
     seatNumber: int,    //座位号
-    status: bool    //为真可选，为假不可选
+    status: bool        //为真可选，为假不可选
 }
 
 //订单
 Struct Order{
-    orderId: int,    //订单id
-    status: bool,    //真-已付款 假-未付款
-    orderNumber: string,    //订单号
-    orderTime: string,    //订单时间
-    movieName: string,    //电影名
-    cinemasName: int,    //影院名
-    sessionNum: int,    //场次号
-    startTime: string,    //开始时间
-    price: int,    //应付多少
-    seat: []Seat,    //已选座位
+    orderId: int,          //订单id
+    status: bool,          //真-已付款 假-未付款
+    orderNumber: string,   //订单号
+    orderTime: string,     //订单时间
+    movieName: string,     //电影名
+    cinemasName: int,      //影院名
+    sessionNum: int,       //场次号
+    startTime: string,     //开始时间
+    price: int,            //应付多少
+    seat: []Seat,          //已选座位
 }
