@@ -80,7 +80,7 @@
 ```javascript
 {
     userName: string,    //用户名
-    userPwd: string,    //用户密码
-    userImg: string,    //用户头像
+    userPwd: string,     //用户密码
+    userImg: string,     //用户头像
 }
 ```
