@@ -107,3 +107,39 @@
     status: bool    //订单状态
 }
 ```
+
+## 用户登录
+
+> url:/userLogin
+
+- input
+```javascript
+{
+    userName: string,    //用户名
+    userPasswd: string     //密码
+}
+```
+- output
+```javascript
+{
+    result: bool    //登录结果
+}
+```
+
+## 用户注册
+
+> url:/userLogin
+
+- input
+```javascript
+{
+    userName: string,    //用户名
+    userPasswd: string     //密码
+}
+```
+- output
+```javascript
+{
+    result: bool    //注册结果
+}
+```
