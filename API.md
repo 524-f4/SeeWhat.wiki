@@ -128,7 +128,7 @@
 
 ## 7.用户注册
 
-> url:/userLogin
+> url:/userRegister
 
 - input
 ```javascript
