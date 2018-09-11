@@ -84,3 +84,26 @@
     userImg: string,     //用户头像
 }
 ```
+
+## 5.提交订单
+
+> url:/postOrder
+
+- input
+```javascript
+{
+    userName: string,    //用户名
+    movieName: string,    //电影名
+    cinemaId: int,    //影院id
+    sessionId: int,    //场次id
+    seat: []seat    //已选座位
+}
+```
+- output
+```javascript
+{
+    orderId: string,    //订单序列号
+    orderTime: string,    //订单时间
+    status: bool    //订单状态
+}
+```
