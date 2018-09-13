@@ -2,6 +2,20 @@
 
 ```javascript
 
+// 电影
+Movie{
+    movieId: int,               //电影id
+    movieName: string,          //电影名
+    movieEnglishName: string    //电影英文名
+    rating: float,              //评分
+    actors: string,             //演员
+    nearestCinemaCount: int,    //周边影院数
+    nearestShowTimeCount: int,  //周边影院最近播放次数
+    img: string，               //电影图片
+    type: []string,             //电影的类型
+    time: string,               //电影时长
+}
+
 // 影院
 Struct Cinemas{
     cinnemasId: int,        //影院id
