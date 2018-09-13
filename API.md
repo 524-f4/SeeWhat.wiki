@@ -88,7 +88,7 @@ base_usl : www.klusfq.cn
 
 ## 4.根据userId获取用户信息
 
-> url:/getUserInfor
+> url: `/user/info`
 
 - input:
 
@@ -133,7 +133,7 @@ base_usl : www.klusfq.cn
 
 ## 6.用户登录
 
-> url:/userLogin
+> url: `/user/login`
 
 - input
 ```javascript
@@ -151,7 +151,7 @@ base_usl : www.klusfq.cn
 
 ## 7.用户注册
 
-> url:/userRegister
+> url: `/user/register`
 
 - input
 ```javascript
