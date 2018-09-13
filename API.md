@@ -1,5 +1,7 @@
 # 接口列表
 
+base_usl : www.klusfq.cn
+
 ## 0.获取影院列表
 
 > url: `/movie/list`
@@ -23,7 +25,7 @@
 
 ## 1.获取周边影院
 
-> url:/getSurroundCinemas
+> url: `/cinima/surround`
 
 - input:
 
@@ -43,7 +45,7 @@
 
 ## 2.获取某场次票数和座位
 
-> url /getSessioninfo
+> url `/session/detail`
 
 - input:
 
@@ -66,7 +68,7 @@
 
 ## 3.根据用户id获取订单信息
 
-> url:/getOrderInfor
+> url: `/order/create`
 
 - input:
 
