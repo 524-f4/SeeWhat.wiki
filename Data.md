@@ -4,6 +4,7 @@
 
 // 电影
 struct Movie{
+    id: int,                    //索引值, 系统存储数据的id
     movieId: int,               //电影id
     movieName: string,          //电影名
     movieEnglishName: string    //电影英文名
