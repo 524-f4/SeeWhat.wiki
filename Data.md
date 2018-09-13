@@ -3,7 +3,7 @@
 ```javascript
 
 // 电影
-Movie{
+struct Movie{
     movieId: int,               //电影id
     movieName: string,          //电影名
     movieEnglishName: string    //电影英文名
