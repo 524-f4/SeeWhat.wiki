@@ -113,19 +113,19 @@
 - input
 ```javascript
 {
-    userName: string,    //用户名
-    movieName: string,    //电影名
-    cinemaId: int,    //影院id
+    userName: string,  //用户名
+    movieId: int,      //电影id
+    cinemaId: int,     //影院id
     sessionId: int,    //场次id
-    seat: []seat    //已选座位
+    seatId: int        //已选座位
 }
 ```
 - output
 ```javascript
 {
-    orderId: string,    //订单序列号
+    orderId: string,      //订单序列号
     orderTime: string,    //订单时间
-    status: bool    //订单状态
+    status: bool          //订单状态
 }
 ```
 
