@@ -68,7 +68,7 @@ base_usl : www.klusfq.cn
 
 ## 3.根据用户id获取订单信息
 
-> url: `/order/create`
+> url: `/order/detail`
 
 - input:
 
@@ -110,7 +110,7 @@ base_usl : www.klusfq.cn
 
 ## 5.提交订单
 
-> url:/postOrder
+> url: `/order/create`
 
 - input
 ```javascript
