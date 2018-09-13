@@ -1,5 +1,22 @@
 # 接口列表
 
+## 0.获取影院列表
+
+> url: `/movie/list`
+
+- input:
+
+```javascript
+{}
+```
+- output:
+
+```javascript
+{
+    movies: []Movie    // 电影列表
+}
+```
+
 ## 1.获取周边影院
 
 > url:/getSurroundCinemas
