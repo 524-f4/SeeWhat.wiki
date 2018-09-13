@@ -7,13 +7,17 @@
 - input:
 
 ```javascript
-{}
+{
+    boundaryId: int,    // 索引分割id, 上一次请求返回的lastId, 第一次为0
+}
 ```
 - output:
 
 ```javascript
 {
-    movies: []Movie    // 电影列表
+    movies: []Movie,    // 电影列表
+    lastId: int         // 每次取8部电影, 这是最后第八部电影的索引值(不是movieId)
+    isLast: bool        // 是否到底, true则没有后续内容, false表示可以加载更多
 }
 ```
 
